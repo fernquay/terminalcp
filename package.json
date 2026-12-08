@@ -30,7 +30,7 @@
 	"license": "MIT",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/markkennethbadilla/terminalcp.git"
+		"url": "git+https://github.com/fernquay/terminalcp.git"
 	},
 	"engines": {
 		"node": ">=20.0.0"

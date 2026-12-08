@@ -45,7 +45,7 @@ output in memory, and listens on the named pipe (Windows) or
   Windows and fails if `dist/terminal-server.js` lacks the named pipe.
   Expected CI use is about 20 minutes a month.
 - Consumer: mkb-agentops installs it with
-  `npm install --prefix %USERPROFILE%\terminalcp github:markkennethbadilla/terminalcp#<tag>`
+  `npm install --prefix %USERPROFILE%\terminalcp github:fernquay/terminalcp#<tag>`
   (`versions.json`, entry `terminalcp`). To release, bump `version`, tag
   `v<version>`, push the tag, then change the tag in that entry.
 - Upstream changes: `git fetch upstream` (remote `badlogic/terminalcp`) and
